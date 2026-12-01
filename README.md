@@ -5,6 +5,7 @@ Diario nutricional local con experiencia móvil, recetas y aprendizaje básico d
 - **Hoy:** calendario semanal, tarjeta de calorías, tres tarjetas de macros y agua en una fila compacta; consumido frente a meta, con comidas debajo.
 - **Registrar:** consulta un alimento y su cantidad; confirma para guardarlo.
 - **Recetas:** 24 preparaciones nuevas, búsqueda por ingrediente, categorías, favoritas y cantidades para 1, 2 o 4 porciones. Los menús anteriores siguen disponibles en un bloque desplegable.
+- **Alimentos propios:** carga valores por 100 g o por porción, convierte por peso, conserva las kcal de la etiqueta e incluye macros, micronutrientes opcionales y alias de búsqueda.
 - **Aprender:** porciones, columnas por 100 g y por porción, nutrientes, ejemplo interactivo y ejercicio. El formulario para guardar productos es opcional al final.
 - **Más:** alimentos, respaldos e instalación en la pantalla de inicio.
 
